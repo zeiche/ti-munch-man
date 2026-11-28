@@ -12,7 +12,7 @@ Images below are from the Commodore 64 version.
 
 ## How to run
 
-| Machine | File | How to start it |
+| Platform | File | How to start it |
 |---|---|---|
 | Commodore 64 | `MunchMan.prg` | Load it, then `RUN` |
 | Commodore 64 | `MunchMan.d64` | Disk image: `LOAD"*",8` then `RUN` |
@@ -30,7 +30,7 @@ The Atari 800 / XL / XE version is unfinished: it has no sound yet, and some row
 On every platform, E S D X move Munch Man (the TI's own keys), as does a joystick or controller. A key or the fire
 button starts a game from the title. P pauses. At ARE YOU READY? and GAME OVER, R or 8 is REDO and Z or 9 is BACK.
 
-| Machine | Controller | Other keys |
+| Platform | Controller | Other keys |
 |---|---|---|
 | Commodore 64 | A joystick in port 1 or port 2 | |
 | Atari 800 / XL / XE | A joystick | |
