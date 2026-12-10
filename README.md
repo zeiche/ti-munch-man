@@ -16,14 +16,11 @@ Images below are from the Commodore 64 version.
 |---|---|---|
 | Commodore 64 | `MunchMan.prg` | Load it, then `RUN` |
 | Commodore 64 | `MunchMan.d64` | Disk image: `LOAD"*",8` then `RUN` |
-| Atari 800 / XL / XE | `MunchMan.atr` | Self-booting disk: insert it and switch on |
 | Amiga | `MunchMan.adf` | Self-booting disk: insert it and switch on |
 | Atari ST | `MunchMan.st` | Self-booting disk: insert it and switch on |
 | Linux x64 / arm64 | `MunchMan-linux-x64`, `MunchMan-linux-arm64` | `chmod +x` and run; nothing to install |
 | macOS | `MunchMan-mac-unsigned.zip` | Unzip; the app is not signed by a developer certificate, so the first time: Control-click it, choose Open, then Open again |
 | Windows x64 / arm64 | `MunchMan-x64.exe`, `MunchMan-arm64.exe` | Run the exe |
-
-The Atari 800 / XL / XE version is unfinished: it has no sound yet, and some rows' colours are not yet right.
 
 ## Controls
 
@@ -33,7 +30,6 @@ button starts a game from the title. P pauses. At ARE YOU READY? and GAME OVER, 
 | Platform | Controller | Other keys |
 |---|---|---|
 | Commodore 64 | A joystick in port 1 or port 2 | |
-| Atari 800 / XL / XE | A joystick | |
 | Amiga | A joystick in either port | |
 | Atari ST | A joystick in either port | |
 | Linux | A controller | Arrow keys move. Alt+Enter or F11: full screen. Esc or the controller's Back: quit |
